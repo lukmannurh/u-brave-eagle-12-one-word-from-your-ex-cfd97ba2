@@ -107,3 +107,11 @@ broad relatability, and low duplication risk in a ~4,881-entry field.
 - Commit: — (parent creates repo + commit)
 - Stage: —
 - Claim code: —
+
+## Submission
+
+- Submission: 01a2202d-9fd1-7778-aa59-2ced7124bbf4
+- Commit: 885b3f91406b630e008221d3ceb23642e7b21220
+- Repo: https://github.com/lukmannurh/u-brave-eagle-12-one-word-from-your-ex-cfd97ba2
+- Claim code: AF-V3M86-XXGF5-675D8-00SVV
+- Submitted: 2026-11-28T03:23:28.373Z (parent pipeline)
